@@ -95,7 +95,7 @@ async function run() {
 
 
 
-    //browser section
+    
     app.get('/garden/public', async (req, res) => {
   const publicGardens = await gardenCollection.find({ availability: "Public" }).toArray();
   res.send(publicGardens);
